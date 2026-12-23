@@ -1,0 +1,10 @@
+.build/
+*.apk
+*.ap_
+*.idsig
+*.keystore
+*.jks
+*.pk8
+*.pem
+*.dex
+*.class
